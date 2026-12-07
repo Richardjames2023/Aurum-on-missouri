@@ -5,9 +5,9 @@ import React, { useState, useEffect } from 'react';
 export const DiningHero: React.FC = () => {
   // Array of images for the slider
   const images = [
-    { src: "/img/RESTAURANT-11.webp", alt: "Restaurant dining room, Aurum on Missouri" },
+    { src: "/img/RESTAURANT-11.webp", alt: "A plated signature dish at Aurum on Missouri" },
     { src: "/img/AURUM_-40.webp", alt: "Signature dishes, Aurum on Missouri" },
-    { src: "/img/RESTAURANT-2.webp", alt: "The Restaurant at Aurum Lounge Ambience" }
+    { src: "/img/RESTAURANT-2.webp", alt: "A signature meal served at The Restaurant at Aurum" }
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -100,10 +100,10 @@ export const DiningHero: React.FC = () => {
           </p>
 
           <a 
-            href="tel:+2347077071117"
+            href="tel:+2348133367095"
             className="bg-[#CAA664] hover:bg-[#343434] text-white font-extrabold text-xs tracking-widest uppercase px-10 py-4 shadow-sm transition-all focus:outline-none rounded-none cursor-pointer inline-block"
           >
-            Reserve a Table: +234 707 707 1117
+            Reserve a Table: 08133367095
           </a>
         </div>
 

@@ -8,12 +8,12 @@ export const DiningGalleryMap: React.FC = () => {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   const horizontalGallery: DiningImageGridItem[] = [
-    { id: "g1", image: "/img/AoM-40.webp", altText: "Restaurant dining room, Aurum on Missouri" },
-    { id: "g2", image: "/img/AoM-20.webp", altText: "Luxury Restaurant Seating Architecture Layout" },
-    { id: "g3", image: "/img/AoM-33.webp", altText: "The Bar at Aurum on Missouri" },
-    { id: "g4", image: "/img/AoM-15.webp", altText: "Signature dishes, Aurum on Missouri" },
+    { id: "g1", image: "/img/AoM-40.webp", altText: "Breakfast plate at Aurum on Missouri" },
+    { id: "g2", image: "/img/AoM-20.webp", altText: "Fresh salad served at Aurum on Missouri" },
+    { id: "g3", image: "/img/AoM-33.webp", altText: "Grilled chicken salad at Aurum on Missouri" },
+    { id: "g4", image: "/img/RESTAURANT-2.webp", altText: "A signature meal served at The Restaurant at Aurum" },
     { id: "g5", image: "/img/AoM-13.webp", altText: "Gourmet plating, The Restaurant at Aurum" },
-    { id: "g6", image: "/img/AoM-20.webp", altText: "Signature dining atmosphere, Aurum on Missouri" }
+    { id: "g6", image: "/img/AoM-20.webp", altText: "Fresh salad with grilled chicken at Aurum on Missouri" }
   ];
 
   // Hardware-Accelerated Dynamic Scroll Engine

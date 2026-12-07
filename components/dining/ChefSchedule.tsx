@@ -5,8 +5,8 @@ import { LuClock } from 'react-icons/lu';
 
 const DINING_IMAGES = [
   {
-    src: "/img/AoM-15.webp",
-    alt: "Signature cuisine presentation at Aurum on Missouri",
+    src: "/img/AoM-40.webp",
+    alt: "Breakfast plate at Aurum on Missouri",
   },
   {
     src: "/img/AoM-13.webp",

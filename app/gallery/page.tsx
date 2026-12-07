@@ -12,7 +12,8 @@ import {
   LuImage,
   LuCompass,
   LuCoffee,
-  LuUtensils
+  LuUtensils,
+  LuUsers
 } from "react-icons/lu";
 
 interface GalleryItem {
@@ -27,7 +28,8 @@ const CATEGORIES = [
   { label: "All", icon: LuLayoutGrid },
   { label: "Rooms & Suites", icon: LuCoffee },
   { label: "Dining & Lounges", icon: LuUtensils },
-  { label: "Exterior & Architecture", icon: LuImage }
+  { label: "Exterior & Architecture", icon: LuImage },
+  { label: "Meetings & Events", icon: LuUsers }
 ];
 
 const GALLERY_ITEMS: GalleryItem[] = [
@@ -35,38 +37,38 @@ const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "ext-1",
     src: "/img/DELUXE--5.webp",
-    title: "Main Entrance & Architectural Façade",
-    category: "Exterior & Architecture",
-    description: "The striking contemporary architectural design of Aurum Hotels, blending modern engineering with welcoming luxury."
+    title: "Deluxe Room Interior",
+    category: "Rooms & Suites",
+    description: "A comfortable guest bedroom with soft lighting, modern decor, and a king-size bed."
   },
   {
     id: "ext-2",
-    src: "/img/ANNEXEXEC-18.webp",
+    src: "/img/AoM-15.webp",
     title: "Grand Lobby Reception",
     category: "Exterior & Architecture",
-    description: "Our grand reception area features custom book-matched marble, soaring ceilings, and warm bespoke lighting."
+    description: "A welcoming reception desk and lounge seating greet guests on arrival."
   },
   {
     id: "ext-3",
     src: "/img/AURUM_-54.webp",
-    title: "Sophisticated Lobby Lounge",
-    category: "Exterior & Architecture",
-    description: "An elegantly furnished sanctuary for guests to relax, network, or work while enjoying ambient music and premium refreshments."
+    title: "Guest Room Bed & Details",
+    category: "Rooms & Suites",
+    description: "A neatly prepared guest bed with soft linens and Aurum-branded towels."
   },
   {
     id: "ext-4",
     src: "/img/ANNEXEXEC-13.webp",
-    title: "Illuminated Facade - Night View",
+    title: "Poolside Cabana Entrance",
     category: "Exterior & Architecture",
-    description: "The glowing architectural silhouette of Aurum Hotels & Apartments illuminating the Abuja night sky."
+    description: "The outdoor entrance to the poolside cabana area."
   },
   // Rooms & Suites
   {
     id: "room-1",
     src: "/img/ANNEXEXEC-18.webp",
-    title: "Aurum Premier Royal Suite",
+    title: "Aurum Suite Bedroom",
     category: "Rooms & Suites",
-    description: "Our flagship suite offering unparalleled space, a plush king bed, and panoramic views of the city skyline."
+    description: "A bright, spacious bedroom with a king bed and contemporary furnishings."
   },
   {
     id: "room-2",
@@ -80,43 +82,43 @@ const GALLERY_ITEMS: GalleryItem[] = [
     src: "/img/STANDARD-.webp",
     title: "Signature Studio Bedroom",
     category: "Rooms & Suites",
-    description: "A refined space designed for comfort and focus, featuring high-end linen and ergonomic workstations."
+    description: "A comfortable guest bedroom with soft lighting and modern decor."
   },
   {
     id: "room-4",
     src: "/img/CONFERENCEROOM-2.webp",
-    title: "Deluxe Suite Comfort",
-    category: "Rooms & Suites",
-    description: "Relaxing neutral tones and soft ambient lighting define the sleeping quarters of our Deluxe Suite."
+    title: "Executive Conference Room",
+    category: "Meetings & Events",
+    description: "A private boardroom arranged for executive meetings and presentations."
   },
   {
     id: "room-5",
     src: "/img/ANNEXEXEC-6.webp",
-    title: "Standard Skyline Sanctuary",
+    title: "Contemporary Guest Room",
     category: "Rooms & Suites",
-    description: "A modern, spacious room overlooking Abuja's iconic landmarks and serene park spaces."
+    description: "A modern guest bedroom with a comfortable bed and warm accent lighting."
   },
   // Dining & Lounges
   {
     id: "dining-1",
     src: "/img/RESTAURANT-2.webp",
-    title: "Aurum Gourmet Restaurant",
+    title: "Signature Plated Meal",
     category: "Dining & Lounges",
-    description: "Experience a culinary journey featuring a mix of local African flavors and international haute cuisine."
+    description: "A freshly prepared meal served at The Restaurant at Aurum."
   },
   {
     id: "dining-2",
     src: "/img/AURUM_-44.webp",
-    title: "Fine Dining Table Setting",
+    title: "Signature Nigerian Dish",
     category: "Dining & Lounges",
-    description: "Meticulous table arrangements and premium dining setups for our private guests and banquets."
+    description: "A plated Nigerian meal prepared at The Restaurant at Aurum."
   },
   {
     id: "dining-3",
     src: "/img/RESTAURANT-11.webp",
-    title: "The Wine Cellar Selection",
+    title: "Grilled Signature Dish",
     category: "Dining & Lounges",
-    description: "A curated collection of fine international and regional wines to pair perfectly with your culinary selection."
+    description: "A grilled meal presented with a selection of sides."
   },
   
 ];

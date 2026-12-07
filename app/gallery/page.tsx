@@ -41,13 +41,13 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "Rooms & Suites",
     description: "A comfortable guest bedroom with soft lighting, modern decor, and a king-size bed."
   },
-  {
-    id: "ext-2",
-    src: "/img/AoM-15.webp",
-    title: "Grand Lobby Reception",
-    category: "Exterior & Architecture",
-    description: "A welcoming reception desk and lounge seating greet guests on arrival."
-  },
+  // {
+  //   id: "ext-2",
+  //   src: "/img/AoM-15.webp",
+  //   title: "Grand Lobby Reception",
+  //   category: "Exterior & Architecture",
+  //   description: "A welcoming reception desk and lounge seating greet guests on arrival."
+  // },
   {
     id: "ext-3",
     src: "/img/AURUM_-54.webp",
